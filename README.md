@@ -1,16 +1,46 @@
-## Hi there 👋
+# ✨ Aditya Kumar | Data Science & ML Learner
 
-<!--
-**itsadityak201/itsadityak201** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm **Aditya Kumar**, currently learning **Python, Data Science, Machine Learning, and AI**.  
+I love working with data, building ML models, and improving my skills every day.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 📚 Learning **Data Science, ML, AI**
+- 🐍 Writing Python daily  
+- 📊 Practicing Pandas, NumPy, Matplotlib  
+- 🤖 Exploring Scikit-Learn & ML models  
+- 🎯 Goal: Become a **Machine Learning Engineer / Data Scientist**
+
+---
+
+## 🧠 Tech Stack
+- **Languages:** Python, SQL  
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn  
+- **Tools:** Jupyter Notebook, Git, GitHub, VS Code  
+- **Domains:** Data Analysis, Machine Learning, AI
+
+---
+
+## 📈 GitHub Stats
+
+### ⭐ GitHub Stats
+![Aditya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adityakumar&show_icons=true&theme=radical)
+
+### 📊 Top Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adityakumar&layout=compact&theme=radical)
+
+### 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=adityakumar&theme=radical)
+
+---
+
+## 📂 Projects Coming Soon!
+- ML beginner projects  
+- Data analysis case studies  
+- Python automation scripts  
+
+---
+
+## 🔗 Connect With Me
+- ✉️ Email: your-email-here  
